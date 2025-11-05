@@ -1,0 +1,89 @@
+/* Full-page dark background */
+.login-div {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0d0d0d;
+  font-family: "Poppins", sans-serif;
+  color: #f1f1f1;
+  margin: 0;
+  padding: 0;
+}
+
+/* Form container */
+.login-form {
+  background: #1a1a1a;
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+  width: 360px;
+  text-align: center;
+}
+
+/* Labels */
+.div-label label {
+  display: block;
+  font-weight: 600;
+  color: #eaeaea;
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+/* Input fields */
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #f1f1f1;
+  transition: all 0.3s ease;
+}
+
+/* Input focus glow */
+.login-form input:focus {
+  border-color: #15171a;
+  box-shadow: 0 0 8px #1b1b1c;
+  outline: none;
+}
+
+/* Submit button */
+.login-button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #151a1f 0%, #43595b 100%);
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.login-button:hover {
+  background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+  box-shadow: 0 0 10px #00f2fe;
+}
+
+/* Message text */
+.login-form p {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Dynamic colors for messages */
+.login-form p.success {
+  color: #00ff88;
+}
+
+.login-form p.error {
+  color: #ff4d4d;
+}

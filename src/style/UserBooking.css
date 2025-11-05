@@ -1,0 +1,83 @@
+/* Container for all bookings */
+.bookings-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #000; /* black background */
+  color: #fff; /* white text */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.bookings-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* No bookings text */
+.no-bookings {
+  text-align: center;
+  font-size: 18px;
+  color: #ccc;
+}
+
+/* Loading and error text */
+.loading-text,
+.error-text {
+  text-align: center;
+  font-size: 18px;
+  color: #ff4d4d;
+}
+
+/* List of bookings */
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Individual booking card */
+.booking-card {
+  background-color: #fff; /* white card */
+  color: #000;
+  border-radius: 8px;
+  padding: 15px 20px;
+  border: 2px solid #000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Booking details inside card */
+.booking-item {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* Button styling */
+.booking-button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+  border: 2px solid #000;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.booking-button:hover {
+  background-color: #fff;
+  color: #000;
+  border-color: #000;
+}

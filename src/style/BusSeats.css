@@ -1,0 +1,87 @@
+/* Container */
+.bus-seats-container {
+    padding: 40px;
+    font-family: 'Arial', sans-serif;
+    background-color: #121212; /* dark background */
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* Bus card */
+.bus-card {
+    background-color: #1f1f1f; /* slightly lighter black */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+    margin-bottom: 30px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+}
+
+.bus-card h2 {
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.bus-info p {
+    margin: 6px 0;
+    font-size: 16px;
+    color: #ccc;
+}
+
+/* Seats grid */
+.seats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 12px;
+}
+
+/* Seat buttons */
+.seat-button {
+    padding: 15px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 2px solid #fff;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s, color 0.2s;
+    font-size: 16px;
+}
+
+/* Available seats */
+.seat-button.available {
+    background-color: #000;
+    color: #fff;
+}
+
+.seat-button.available:hover {
+    background-color: #fff;
+    color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.4);
+}
+
+/* Booked seats */
+.seat-button.booked {
+    background-color: #555;
+    color: #999;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.seat-button.booked:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Heading for seats */
+h3 {
+    margin-bottom: 20px;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+}
